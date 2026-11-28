@@ -32,7 +32,7 @@ Website for a dental clinic: service pages, a request form and an admin panel fo
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white)
 
-### 🎓 [HopeClass](https://github.com/nighttcrawlerr/HopeClass)
+### 🎓 [HopeClass](https://hopeclass.ru/)
 Multi-tenant platform for tutors and schools: schedule, homework, materials, finances, notifications, and roles for teacher, student and parent. One app serves many schools, each with its own database.
 
 ![Next.js](https://img.shields.io/badge/Next.js_14-000?style=flat-square&logo=nextdotjs&logoColor=white)
