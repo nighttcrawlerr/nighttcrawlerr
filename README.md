@@ -21,7 +21,7 @@
 
 ## 🚀 Projects
 
-### 🦷 [Dental Buro Clinic](https://github.com/nighttcrawlerr/Dental-Buro)
+### 🦷 [Dental Buro Clinic](https://dentalburoclinic.ru/)
 Website for a dental clinic: service pages, a request form and an admin panel for viewing requests.
 
 ![Next.js](https://img.shields.io/badge/Next.js_16-000?style=flat-square&logo=nextdotjs&logoColor=white)
